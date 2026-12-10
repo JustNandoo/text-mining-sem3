@@ -1,0 +1,7 @@
+,Ringkasan,Klaim,Pasal sumber,Status,Jenis kesalahan,Ditandai cek_fakta
+1,Abstractive,Judul peraturan disambung dengan '(Berita Negara Republik Indonesia Tahun 2024 Nomor 1051)',Mengingat angka 7 (Permendiktisaintek 1/2024),Salah,pasal tercampur,tidak
+2,Abstractive,Penjaminan Mutu Pendidikan Tinggi adalah kegiatan sistemik untuk meningkatkan mutu secara berencana dan berkelanjutan,Pasal 1 angka 1,Benar,-,tidak
+3,Abstractive,Program doktor terapan minimal mampu mengembangkan keahlian spesifik dan memperdalam ilmu (terpotong),Pasal 9 huruf k,Benar,- (angka 2 adalah nomor butir),ya
+4,Hibrida,"Siklus SPMI (penetapan, pelaksanaan) disambung dengan 'LAM menilai ... menetapkan status terakreditasi'",Pasal 68 ayat (1) dan Pasal 77 ayat (2),Salah,pasal tercampur,ya
+5,Hibrida,Perguruan tinggi atau program studi yang 'mengemukakan permohonan akreditsi' (terpotong),Pasal 77 ayat (2),Salah,"klaim lain (kata berubah, terpotong)","ya, salah cocok ke Pasal 114"
+6,Abstractive tanpa batas pasal (4.3),Mahasiswa program sarjana dan sarjana terapan wajib melaksanakan kegiatan magang,Pasal 18 ayat (4) dan (5),Salah,kata modal,tidak diperiksa

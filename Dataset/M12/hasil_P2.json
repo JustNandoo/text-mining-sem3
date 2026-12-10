@@ -1,0 +1,415 @@
+{
+ "lengkap": true,
+ "korpus": {
+  "n": 2000,
+  "pilih": [
+   1,
+   3,
+   4
+  ],
+  "skor": [
+   0.323,
+   0.288,
+   0.334,
+   0.32,
+   0.309,
+   0.302
+  ],
+  "idf": {
+   "bus": 4.795,
+   "listrik": 4.474,
+   "kota": 2.415,
+   "program": 3.66,
+   "polusi": 5.466,
+   "tarif": 5.829,
+   "cuaca": 4.751,
+   "cerah": 5.657,
+   "menyelimuti": 6.404,
+   "pekan": 2.821
+  }
+ },
+ "mini": [
+  {
+   "no": 0,
+   "judul": "Biaya pesta ultah anak kian menggila",
+   "metode": "Lead-3",
+   "kalimat": "[1, 2, 3]",
+   "skor": 4.0,
+   "alasan": "Lead-3 langsung menyebut biaya pesta yang mahal dan contoh permintaan klien."
+  },
+  {
+   "no": 0,
+   "judul": "Biaya pesta ultah anak kian menggila",
+   "metode": "Luhn",
+   "kalimat": "[13, 15, 27]",
+   "skor": 3.0,
+   "alasan": "Memuat biaya 70.000 pound, tetapi kalimat 13 dan 15 isinya sama (pesta Peter Pan) sehingga redundan."
+  },
+  {
+   "no": 0,
+   "judul": "Biaya pesta ultah anak kian menggila",
+   "metode": "TF-IDF",
+   "kalimat": "[9, 14, 25]",
+   "skor": 2.0,
+   "alasan": "Kalimat pendek yang lepas konteks: pertanyaan retoris dan 'biaya tersebut' tanpa acuan."
+  },
+  {
+   "no": 0,
+   "judul": "Biaya pesta ultah anak kian menggila",
+   "metode": "TextRank",
+   "kalimat": "[15, 20, 24]",
+   "skor": 3.0,
+   "alasan": "Memuat angka 70.000 pound, tetapi isinya melompat ke akademi film dan pesta tanpa hadiah."
+  },
+  {
+   "no": 1,
+   "judul": "Perundingan Israel-Palestina kembali buntu",
+   "metode": "Lead-3",
+   "kalimat": "[1, 2, 3]",
+   "skor": 3.0,
+   "alasan": "Lead-3 memberi konteks perundingan tetapi tidak menyebut tenggat yang berakhir."
+  },
+  {
+   "no": 1,
+   "judul": "Perundingan Israel-Palestina kembali buntu",
+   "metode": "Luhn",
+   "kalimat": "[1, 4, 7]",
+   "skor": 2.0,
+   "alasan": "Satu kalimat konteks perundingan, dua kalimat soal pernyataan apartheid Kerry yang bukan inti berita."
+  },
+  {
+   "no": 1,
+   "judul": "Perundingan Israel-Palestina kembali buntu",
+   "metode": "TF-IDF",
+   "kalimat": "[1, 2, 3]",
+   "skor": 3.0,
+   "alasan": "Sama dengan Lead-3, memberi konteks perundingan tetapi tidak menyebut tenggat berakhir."
+  },
+  {
+   "no": 1,
+   "judul": "Perundingan Israel-Palestina kembali buntu",
+   "metode": "TextRank",
+   "kalimat": "[4, 5, 7]",
+   "skor": 2.0,
+   "alasan": "Seluruhnya soal pernyataan apartheid Kerry, cerita sampingan."
+  },
+  {
+   "no": 2,
+   "judul": "Pembunuhan WNI yang gemparkan Inggris",
+   "metode": "Lead-3",
+   "kalimat": "[1, 2, 3]",
+   "skor": 4.0,
+   "alasan": "Lead-3 memuat korban, lokasi, dan pelaku secara runtut."
+  },
+  {
+   "no": 2,
+   "judul": "Pembunuhan WNI yang gemparkan Inggris",
+   "metode": "Luhn",
+   "kalimat": "[2, 15, 26]",
+   "skor": 4.0,
+   "alasan": "Sama dengan TextRank, memuat pembunuhan dua WNI dan latar pelaku."
+  },
+  {
+   "no": 2,
+   "judul": "Pembunuhan WNI yang gemparkan Inggris",
+   "metode": "TF-IDF",
+   "kalimat": "[18, 19, 21]",
+   "skor": 1.0,
+   "alasan": "Hanya pertanyaan retoris dan kondisi jenazah, pembaca tidak tahu siapa korbannya."
+  },
+  {
+   "no": 2,
+   "judul": "Pembunuhan WNI yang gemparkan Inggris",
+   "metode": "TextRank",
+   "kalimat": "[2, 15, 26]",
+   "skor": 4.0,
+   "alasan": "Memuat pembunuhan, latar pelaku, dan reaksi pembaca koran Inggris."
+  },
+  {
+   "no": 3,
+   "judul": "Konflik Mali, puluhan tewas di wilayah utara",
+   "metode": "Lead-3",
+   "kalimat": "[1, 2, 3]",
+   "skor": 3.0,
+   "alasan": "Lead-3 memuat lokasi dan operasi militer, tetapi jumlah korban tidak ada."
+  },
+  {
+   "no": 3,
+   "judul": "Konflik Mali, puluhan tewas di wilayah utara",
+   "metode": "Luhn",
+   "kalimat": "[2, 12, 14]",
+   "skor": 2.0,
+   "alasan": "Kalimat soal pesawat pengintai AS di Nigeria tidak relevan dengan pertempuran di Mali."
+  },
+  {
+   "no": 3,
+   "judul": "Konflik Mali, puluhan tewas di wilayah utara",
+   "metode": "TF-IDF",
+   "kalimat": "[1, 13, 15]",
+   "skor": 2.0,
+   "alasan": "Kalimat pengintaian dan penarikan 4.000 tentara Prancis bukan inti berita."
+  },
+  {
+   "no": 3,
+   "judul": "Konflik Mali, puluhan tewas di wilayah utara",
+   "metode": "TextRank",
+   "kalimat": "[1, 2, 9]",
+   "skor": 3.0,
+   "alasan": "Memuat baku tembak dan janji 2.000 tentara Chad, jumlah korban tidak ada."
+  },
+  {
+   "no": 4,
+   "judul": "Mahasiswa bunuh diri karena kepergok mencontek, universitas dibakar",
+   "metode": "Lead-3",
+   "kalimat": "[1, 2, 3]",
+   "skor": 5.0,
+   "alasan": "Lead-3 lengkap: kampus dibakar, tuduhan ke staf, mahasiswi gantung diri."
+  },
+  {
+   "no": 4,
+   "judul": "Mahasiswa bunuh diri karena kepergok mencontek, universitas dibakar",
+   "metode": "Luhn",
+   "kalimat": "[1, 2, 3]",
+   "skor": 5.0,
+   "alasan": "Sama dengan Lead-3, memuat pembakaran kampus dan sebab bunuh diri."
+  },
+  {
+   "no": 4,
+   "judul": "Mahasiswa bunuh diri karena kepergok mencontek, universitas dibakar",
+   "metode": "TF-IDF",
+   "kalimat": "[7, 9, 11]",
+   "skor": 2.0,
+   "alasan": "Kutipan saksi dan akhir unjuk rasa, tanpa menjelaskan kenapa kampus dibakar."
+  },
+  {
+   "no": 4,
+   "judul": "Mahasiswa bunuh diri karena kepergok mencontek, universitas dibakar",
+   "metode": "TextRank",
+   "kalimat": "[1, 2, 7]",
+   "skor": 4.0,
+   "alasan": "Kehilangan detail bunuh diri dan diakhiri kutipan yang terpotong."
+  }
+ ],
+ "dua_puluh": [
+  {
+   "no": 0,
+   "judul": "Biaya pesta ultah anak kian menggila",
+   "jumlah_kalimat": 29,
+   "kalimat_lead3": "[1, 2, 3]",
+   "kalimat_textrank": "[15, 20, 24]",
+   "L3": 4.0,
+   "TR": 3.0,
+   "pemenang": "Lead-3",
+   "alasan": "Lead-3 langsung menyebut biaya pesta yang mahal dan contoh permintaan klien. TextRank memuat angka 70.000 pound tapi isinya melompat dari pesta Peter Pan ke akademi film."
+  },
+  {
+   "no": 1,
+   "judul": "Perundingan Israel-Palestina kembali buntu",
+   "jumlah_kalimat": 12,
+   "kalimat_lead3": "[1, 2, 3]",
+   "kalimat_textrank": "[4, 5, 7]",
+   "L3": 3.0,
+   "TR": 2.0,
+   "pemenang": "Lead-3",
+   "alasan": "Lead-3 memberi konteks perundingan tetapi tidak menyebut tenggat yang berakhir. TextRank seluruhnya soal pernyataan apartheid Kerry, cerita sampingan."
+  },
+  {
+   "no": 2,
+   "judul": "Pembunuhan WNI yang gemparkan Inggris",
+   "jumlah_kalimat": 26,
+   "kalimat_lead3": "[1, 2, 3]",
+   "kalimat_textrank": "[2, 15, 26]",
+   "L3": 4.0,
+   "TR": 4.0,
+   "pemenang": "Seri",
+   "alasan": "Keduanya memuat dua WNI dibunuh di Hong Kong dan pelakunya bankir Inggris. Lead-3 lebih runtut, TextRank menambah reaksi pembaca koran Inggris yang sesuai sudut berita."
+  },
+  {
+   "no": 3,
+   "judul": "Konflik Mali, puluhan tewas di wilayah utara",
+   "jumlah_kalimat": 16,
+   "kalimat_lead3": "[1, 2, 3]",
+   "kalimat_textrank": "[1, 2, 9]",
+   "L3": 3.0,
+   "TR": 3.0,
+   "pemenang": "Seri",
+   "alasan": "Keduanya memuat baku tembak di Ifoghas dan operasi Prancis, tetapi tidak ada yang menyebut 13 tentara Chad dan 65 militan tewas."
+  },
+  {
+   "no": 4,
+   "judul": "Mahasiswa bunuh diri karena kepergok mencontek, universitas dibakar",
+   "jumlah_kalimat": 11,
+   "kalimat_lead3": "[1, 2, 3]",
+   "kalimat_textrank": "[1, 2, 7]",
+   "L3": 5.0,
+   "TR": 4.0,
+   "pemenang": "Lead-3",
+   "alasan": "Lead-3 lengkap: kampus dibakar, tuduhan ke staf, mahasiswi 18 tahun gantung diri. TextRank kehilangan detail bunuh diri dan diakhiri kutipan yang terpotong."
+  },
+  {
+   "no": 5,
+   "judul": "Yaya Toure terancam kartu merah FA",
+   "jumlah_kalimat": 9,
+   "kalimat_lead3": "[1, 2, 3]",
+   "kalimat_textrank": "[1, 3, 6]",
+   "L3": 4.0,
+   "TR": 5.0,
+   "pemenang": "TextRank",
+   "alasan": "TextRank memuat ancaman larangan tiga pertandingan yang jadi inti referensi. Lead-3 berhenti di kemungkinan FA mengkaji ulang."
+  },
+  {
+   "no": 6,
+   "judul": "AS perintahkan warganya keluar Turki terkait keamanan",
+   "jumlah_kalimat": 9,
+   "kalimat_lead3": "[1, 2, 3]",
+   "kalimat_textrank": "[1, 5, 8]",
+   "L3": 3.0,
+   "TR": 2.0,
+   "pemenang": "Lead-3",
+   "alasan": "Lead-3 menyebut warga dikeluarkan dari Adana, Izmir, Mugla walau subjeknya menggantung. TextRank mengulang soal pemboman dan tidak menyebut perintah evakuasi."
+  },
+  {
+   "no": 7,
+   "judul": "Lagi, protes anti pernikahan gay di Prancis",
+   "jumlah_kalimat": 14,
+   "kalimat_lead3": "[1, 2, 3]",
+   "kalimat_textrank": "[1, 2, 14]",
+   "L3": 5.0,
+   "TR": 4.0,
+   "pemenang": "Lead-3",
+   "alasan": "Lead-3 memuat jumlah peserta 150.000 sampai satu juta dan bentrokan. TextRank kalimat ketiganya mengulang info unjuk rasa tahun lalu."
+  },
+  {
+   "no": 8,
+   "judul": "Polisi Irak jadi sasaran serangan militan",
+   "jumlah_kalimat": 12,
+   "kalimat_lead3": "[1, 2, 3]",
+   "kalimat_textrank": "[1, 7, 8]",
+   "L3": 3.0,
+   "TR": 2.0,
+   "pemenang": "Lead-3",
+   "alasan": "Lead-3 tetap seputar serangan ke polisi walau tidak menyebut tiga polisi tewas. TextRank bergeser ke serangan yang menewaskan 60 warga Suni."
+  },
+  {
+   "no": 9,
+   "judul": "Penembak polisi masih diburu",
+   "jumlah_kalimat": 13,
+   "kalimat_lead3": "[1, 2, 3]",
+   "kalimat_textrank": "[6, 10, 13]",
+   "L3": 4.0,
+   "TR": 3.0,
+   "pemenang": "Lead-3",
+   "alasan": "Lead-3 memuat penembakan Aiptu Dwiyatna dan pertanyaan kaitan dengan terorisme. TextRank rinci soal pelaku dan luka, tapi sudut terorisme hilang."
+  },
+  {
+   "no": 10,
+   "judul": "Bangladesh batasi gerak pengungsi Rohingya",
+   "jumlah_kalimat": 28,
+   "kalimat_lead3": "[1, 2, 3]",
+   "kalimat_textrank": "[3, 12, 23]",
+   "L3": 5.0,
+   "TR": 3.0,
+   "pemenang": "Lead-3",
+   "alasan": "Lead-3 memuat pembatasan gerak dan 400.000 pengungsi. TextRank menyebut 400.000 tetapi tidak menyebut pembatasan geraknya."
+  },
+  {
+   "no": 11,
+   "judul": "Israel beri izin pembangunan rumah warga Palestina dan Yahudi di Tepi Barat",
+   "jumlah_kalimat": 26,
+   "kalimat_lead3": "[1, 2, 3]",
+   "kalimat_textrank": "[1, 4, 12]",
+   "L3": 4.0,
+   "TR": 3.0,
+   "pemenang": "Lead-3",
+   "alasan": "Lead-3 menyebut 700 rumah Palestina dan 6.000 rumah Yahudi. TextRank hanya menyebut izin secara umum lalu masuk ke spekulasi soal Kushner."
+  },
+  {
+   "no": 12,
+   "judul": "Pria Israel diduga ke Suriah dengan paralayang",
+   "jumlah_kalimat": 16,
+   "kalimat_lead3": "[1, 2, 3]",
+   "kalimat_textrank": "[7, 14, 15]",
+   "L3": 4.0,
+   "TR": 3.0,
+   "pemenang": "Lead-3",
+   "alasan": "Lead-3 memperkenalkan pria yang terbang ke Suriah dan ancaman Netanyahu. TextRank informatif soal arah terbang, tetapi dibuka dengan 'orang itu' tanpa pengenalan."
+  },
+  {
+   "no": 13,
+   "judul": "Hari pertama unjuk rasa warga di Gaza, sedikitnya delapan warga Palestina tewas",
+   "jumlah_kalimat": 24,
+   "kalimat_lead3": "[1, 2, 3]",
+   "kalimat_textrank": "[1, 10, 14]",
+   "L3": 3.0,
+   "TR": 3.0,
+   "pemenang": "Seri",
+   "alasan": "Keduanya memuat unjuk rasa di perbatasan Gaza, tetapi tidak ada yang menyebut korban tewas dan cedera yang menjadi inti referensi."
+  },
+  {
+   "no": 14,
+   "judul": "Bom sasar daerah-daerah Syiah di Irak",
+   "jumlah_kalimat": 12,
+   "kalimat_lead3": "[1, 2, 3]",
+   "kalimat_textrank": "[1, 2, 11]",
+   "L3": 3.0,
+   "TR": 2.0,
+   "pemenang": "Lead-3",
+   "alasan": "Keduanya tidak menyebut 29 tewas dan daerah Syiah. Kalimat ketiga TextRank mengulang isi kalimat pertama soal pasar ramai di hari libur."
+  },
+  {
+   "no": 15,
+   "judul": "Scholes: Manchester United menyedihkan",
+   "jumlah_kalimat": 8,
+   "kalimat_lead3": "[1, 2, 3]",
+   "kalimat_textrank": "[1, 2, 6]",
+   "L3": 4.0,
+   "TR": 3.0,
+   "pemenang": "Lead-3",
+   "alasan": "Lead-3 memuat kritik Scholes dan konteks Van Gaal. Kalimat ketiga TextRank mengulang kutipan yang sama dengan kalimat pertama."
+  },
+  {
+   "no": 16,
+   "judul": "Qatar selidiki 'perlakuan buruk' atas pekerja stadion Piala Dunia",
+   "jumlah_kalimat": 12,
+   "kalimat_lead3": "[1, 2, 3]",
+   "kalimat_textrank": "[1, 9, 10]",
+   "L3": 4.0,
+   "TR": 3.0,
+   "pemenang": "Lead-3",
+   "alasan": "Lead-3 memuat laporan perlakuan buruk, rencana FIFA, dan tanggapan Qatar. TextRank mengulang laporan buruh dan tidak memuat tanggapan Qatar."
+  },
+  {
+   "no": 17,
+   "judul": "KM Sinar Bangun Toba: Empat jadi tersangka, termasuk tiga petugas Dinas Perhubungan",
+   "jumlah_kalimat": 27,
+   "kalimat_lead3": "[1, 2, 3]",
+   "kalimat_textrank": "[5, 7, 21]",
+   "L3": 4.0,
+   "TR": 4.0,
+   "pemenang": "Seri",
+   "alasan": "Lead-3 menyebut empat tersangka termasuk petugas Dishub. TextRank menyebut empat tersangka dan alasannya, kapal melebihi kapasitas 45 penumpang."
+  },
+  {
+   "no": 18,
+   "judul": "Potret penggalang dana Stephen Sutton tak laku",
+   "jumlah_kalimat": 9,
+   "kalimat_lead3": "[1, 2, 3]",
+   "kalimat_textrank": "[1, 4, 7]",
+   "L3": 5.0,
+   "TR": 4.0,
+   "pemenang": "Lead-3",
+   "alasan": "Lead-3 memuat lelang ditutup dan gagal memenuhi harga. Kalimat ketiga TextRank mengulang kalimat pertama soal donasi ke Teenage Cancer Trust."
+  },
+  {
+   "no": 19,
+   "judul": "Harry Potter di internet",
+   "jumlah_kalimat": 12,
+   "kalimat_lead3": "[1, 2, 3]",
+   "kalimat_textrank": "[1, 8, 10]",
+   "L3": 4.0,
+   "TR": 3.0,
+   "pemenang": "Lead-3",
+   "alasan": "Lead-3 memuat buku elektronik, audio, dan situs Pottermore. TextRank diakhiri dua kutipan pendek yang kurang informatif."
+  }
+ ]
+}

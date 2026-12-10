@@ -1,0 +1,16 @@
+id,sistem,kesetiaan,kelancaran,alasan
+20,TextRank (1 kalimat),5,4,"Isi sama dengan referensi, tetapi diawali sisa subjudul 'Konsekuensi'."
+20,T5-small sebelum FT,5,2,"Kutipan benar, tetapi tanda kutip tidak seimbang dan berakhir terpotong di 'Pernyataan'."
+20,T5-small sesudah FT,5,4,"Kutipan 'sinyal kuat' ada di artikel, kalimat utuh, hanya tanda kutip penutup hilang."
+21,TextRank (1 kalimat),5,3,"Fakta benar, tetapi 'kepastian itu' menggantung tanpa acuan."
+21,T5-small sebelum FT,5,2,"Fakta benar, tetapi ada salah ketik 'AB' dan kalimat terakhir terpotong."
+21,T5-small sesudah FT,2,5,"Salah fakta: ABK tiba di Halim, Jakarta, bukan di Filipina selatan."
+22,TextRank (1 kalimat),5,5,"Kalimat utuh dan benar, walau hanya satu kesaksian."
+22,T5-small sebelum FT,5,2,"Fakta benar, tetapi nama rusak ('WeInstein', 'Argentto', 'Weinsstein') dan terpotong."
+22,T5-small sesudah FT,3,5,"Asia Argento disebut aktris Prancis, padahal artikel menyebutnya asal Italia."
+23,TextRank (1 kalimat),5,3,"Benar, tetapi tentang Venezuela dan diawali 'Dan sebelumnya'."
+23,T5-small sebelum FT,5,2,"Fakta 1910 dan 8,5 jam benar, tetapi 'Korutan', 'zonan' dan terpotong."
+23,T5-small sesudah FT,4,5,"Kalimat Chavez ada di artikel, tetapi tanpa konteks terbaca seolah keputusan Korea Utara."
+24,TextRank (1 kalimat),5,4,Kutipan benar tetapi bukan pokok berita.
+24,T5-small sebelum FT,5,5,Dua kalimat utuh yang tersalin benar dari artikel.
+24,T5-small sesudah FT,2,5,"Yang melihat adalah wartawan BBC, bukan warga, dan Tabogon bukan provinsi, melainkan daerah di Provinsi Cebu."

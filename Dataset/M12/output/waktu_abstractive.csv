@@ -1,0 +1,4 @@
+Dokumen,Chunk per tingkat,Detik/chunk,Perkiraan (s),Map reduce (s),Kata,Hibrida: chunk,Hibrida (s),Hibrida: kata
+D03,"[53, 6]",6.18,327.4,184.8,64,[2],9.6,52
+D02_bt,"[19, 3]",3.06,58.1,72.7,65,[3],12.8,59
+D02_pjl,[3],3.87,11.6,15.3,92,[2],13.9,59

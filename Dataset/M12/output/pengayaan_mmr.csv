@@ -1,0 +1,5 @@
+Dokumen,Metode,Kalimat,"Pasangan mirip>0,5",R1-F1,R2-F1,RL-F1
+D03,TextRank,7,3,0.335,0.119,0.217
+D03,MMR,8,1,0.365,0.141,0.243
+D02_bt,TextRank,6,0,0.441,0.144,0.201
+D02_bt,MMR,6,0,0.441,0.144,0.201

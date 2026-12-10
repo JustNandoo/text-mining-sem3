@@ -1,0 +1,7 @@
+Kode,Metode,Relevansi,Keakuratan,Koherensi,Keringkasan,Catatan,Rata-rata
+R5,TextRank,4,5,3,2,"SN Dikti, BAN-PT, LAM, status terakreditasi, keberatan; dua ayat Pasal 77 hampir sama",3.5
+R3,Frekuensi,3,5,2,3,"menyebut dua jenis standar dan BAN-PT, tetapi deretan butir d, e, f tanpa induk kalimat",3.25
+R6,Lead (baseline),2,5,4,2,"Menimbang dan dasar hukum saja, runtut tetapi tidak menyentuh isi pengaturan",3.25
+R2,Abstractive,2,3,2,3,"definisi Pasal 1 benar, tetapi judul disambung sitasi Berita Negara 2024 milik peraturan lain; lompat ke kompetensi doktor terapan dan terpotong",2.5
+R4,Hibrida,2,2,2,3,"siklus SPMI terpotong lalu menyambung ke kalimat akreditasi, ada salah ketik 'akreditsi'",2.25
+R1,TF-IDF,1,3,1,2,"potongan butir (sehat jasmani, nama LAM) dan baris tanda tangan, tidak menyebut pokok utama",1.75

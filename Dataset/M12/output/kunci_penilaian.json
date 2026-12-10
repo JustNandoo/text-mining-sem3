@@ -1,0 +1,8 @@
+{
+  "R1": "TF-IDF",
+  "R2": "Abstractive",
+  "R3": "Frekuensi",
+  "R4": "Hibrida",
+  "R5": "TextRank",
+  "R6": "Lead (baseline)"
+}

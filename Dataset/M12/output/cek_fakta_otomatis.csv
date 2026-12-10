@@ -1,0 +1,26 @@
+,,ringkasan,sumber_terdekat,pasal,kemiripan,angka_baru,lembaga_baru,modal_ringkasan,modal_sumber,perlu_dicek
+D03 Abstractive,0,"PERATURAN MENTERI PENDIDIKAN Tinggi, Sains, dan Teknologi (Berita Nega","7. Peraturan Menteri Pendidikan Tinggi, Sains, dan Teknologi Nomor 1 T","PERATURAN MENTERI PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI",0.88,[],[],[],[],False
+D03 Abstractive,1,Penjaminan Mutu Pendidikan Tinggi adalah kegiatan sistemik untuk menin,Dalam Peraturan Menteri ini yang dimaksud dengan: 1. Penjaminan Mutu P,Pasal 1,0.96,[],[],[],[],False
+D03 Abstractive,2,"Program doktor terapan, minimal: 1. mampu mengembangkan dan meningkatk","k. program doktor terapan, minimal: 1. mampu mengembangkan dan meningk",Pasal 9,0.9,['2'],[],[],[],True
+D03 Hibrida,0,SPMI diimplementasikan melalui siklus kegiatan yang terdiri atas: a. p,(1) SPMI diimplementasikan melalui siklus kegiatan yang terdiri atas: ,Pasal 68,0.6,[],"['LAM', 'perguruan tinggi', 'program studi']",[],[],True
+D03 Hibrida,1,Perguruan tinggi atauprogram studi yang mengemukakan permohonan akredi,dan c. perguruan tinggi dan/atau program studi yang tidak terakreditas,Pasal 114,0.46,[],[],[],['wajib'],True
+D03 TextRank,0,(2) Standar pendidikan tinggi sebagaimana dimaksud pada ayat (1) terdi,(2) Standar pendidikan tinggi sebagaimana dimaksud pada ayat (1) terdi,Pasal 2,1.0,[],[],[],[],False
+D03 TextRank,1,(1) Akreditasi oleh BAN-PT dilakukan terhadap perguruan tinggi.,(1) Akreditasi oleh BAN-PT dilakukan terhadap perguruan tinggi.,Pasal 73,1.0,[],[],[],[],False
+D03 TextRank,2,(1) Akreditasi oleh LAM dilakukan terhadap program studi.,(1) Akreditasi oleh LAM dilakukan terhadap program studi.,Pasal 74,1.0,[],[],[],[],False
+D03 TextRank,3,(2) Dalam hal BAN-PT atau LAM menilai perguruan tinggi atau program st,(2) Dalam hal BAN-PT atau LAM menilai perguruan tinggi atau program st,Pasal 77,1.0,[],[],[],[],False
+D03 TextRank,4,(6) Dalam hal BAN-PT atau LAM menilai perguruan tinggi atau program st,(6) Dalam hal BAN-PT atau LAM menilai perguruan tinggi atau program st,Pasal 77,1.0,[],[],[],[],False
+D03 TextRank,5,(1) Perguruan tinggi dapat mengajukan keberatan terhadap penetapan sta,(1) Perguruan tinggi dapat mengajukan keberatan terhadap penetapan sta,Pasal 80,1.0,[],[],['dapat'],['dapat'],False
+D03 TextRank,6,e. melakukan Akreditasi perguruan tinggi,e. melakukan Akreditasi perguruan tinggi,Pasal 85,1.0,[],[],[],[],False
+D02_bt Abstractive,0,"Penyelenggaraan Pendidikan Tinggi adalah pengaturan, perencanaan, peng",Dalam Peraturan Pemerintah ini yang dimaksud dengan: 1. Penyelenggaraa,Pasal 1,0.98,[],[],[],[],False
+D02_bt Abstractive,1,Lembaga Pemerintah Nonkementerian yang selanjutnya disingkat LPNK adal,22. Lembaga Pemerintah Nonkementerian yang selanjutnya disingkat LPNK ,Pasal 1,1.0,[],[],[],[],False
+D02_bt Abstractive,2,23. Menteri adalah menteri yang menyelenggarakan urusan pemerintahan d,23. Menteri adalah menteri yang menyelenggarakan urusan pemerintahan d,Pasal 1,1.0,[],[],[],[],False
+D02_bt Abstractive,3,Otonomi pengelolaan pada PTN Badan Hukum meliputi: a. bidang akademik.,(2) Perguruan tinggi sebagaimana dimaksud pada ayat (1) meliputi: a. P,Pasal 22,0.57,[],[],[],[],False
+D02_bt Hibrida,0,Dalam melaksanakan tanggung jawab di bidang pengaturan sebagaimana dim,(1) Dalam melaksanakan tanggung jawab di bidang pengaturan sebagaimana,Pasal 4,0.58,[],[],[],[],False
+D02_bt Hibrida,1,Pengaturan mengenai Program Studi dan program Pendidikan Tinggi pada j,(1) Pengaturan mengenai Program Studi dan program Pendidikan Tinggi pa,Pasal 13,0.69,[],[],['paling sedikit'],['paling sedikit'],False
+D02_bt Hibrida,2,Standar Nasional Pendidikan Tinggi...,15. Standar Nasional Pendidikan Tinggi adalah satuan standar yang meli,Pasal 1,0.81,[],[],[],[],False
+D02_bt TextRank,0,Perguruan Tinggi adalah satuan pendidikan yang menyelenggarakan Pendid,4. Perguruan Tinggi adalah satuan pendidikan yang menyelenggarakan Pen,Pasal 1,1.0,[],[],[],[],False
+D02_bt TextRank,1,Pengaturan Penyelenggaraan Pendidikan Tinggi meliputi: a. tanggung jaw,Pengaturan Penyelenggaraan Pendidikan Tinggi meliputi: a. tanggung jaw,Pasal 2,1.0,[],[],[],[],False
+D02_bt TextRank,2,Pengaturan Pengelolaan Perguruan Tinggi meliputi: a. otonomi Perguruan,Pengaturan Pengelolaan Perguruan Tinggi meliputi: a. otonomi Perguruan,Pasal 21,1.0,[],[],[],[],False
+D02_bt TextRank,3,(3) Otonomi Pengelolaan Perguruan Tinggi sebagaimana dimaksud pada aya,(3) Otonomi Pengelolaan Perguruan Tinggi sebagaimana dimaksud pada aya,Pasal 22,1.0,[],[],[],[],False
+D02_bt TextRank,4,b. Pemimpin Perguruan Tinggi sebagai unsur pelaksana akademik sebagaim,b. Pemimpin Perguruan Tinggi sebagai unsur pelaksana akademik sebagaim,Pasal 29,1.0,[],[],[],[],False
+D02_bt TextRank,5,(9) Ketentuan lebih lanjut mengenai organisasi dan tata kelola PTN Bad,(9) Ketentuan lebih lanjut mengenai organisasi dan tata kelola PTN Bad,Pasal 30,1.0,[],[],[],[],False

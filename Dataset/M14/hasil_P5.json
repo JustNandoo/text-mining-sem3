@@ -1,0 +1,160 @@
+{
+ "n_param_juta": 60.5,
+ "memori_mb": 242,
+ "ringkasan_doc": "Pemerintah kota meluncurkan program bus listrik untuk mengurangi polusi udara. Sebanyak 50 bus Listrik akan beroperasi di lima koridor utama mulai bulan depan. Cuaca cerah diperkirakan menyelimuti kota sepanjang akhir pekan. Program bus energi ini didanai anggaran daerah sebesar Rp120 miliar. Dinas perhubungan menyatakan tarif bus elektrik sama dengan tarif semak biasa.",
+ "decoding": [
+  {
+   "konfigurasi": "greedy, tanpa larangan",
+   "jumlah_kata": 0,
+   "bigram_berulang": 0,
+   "detik": 0.55,
+   "ringkasan": ""
+  },
+  {
+   "konfigurasi": "greedy + no_repeat=2",
+   "jumlah_kata": 46,
+   "bigram_berulang": 0,
+   "detik": 0.56,
+   "ringkasan": "Lukisan Van Gogh dibuat di rumah dokter Prancisnya hanya beberapa bulan sebelum dirinya meninggal di tahun 1890. Karyanya ini adalah satu dari beberapa lukisannya yang terjual saat Van Republikgh masih hidup. Rekor penjualan pelukis Belanda pada balai lelang adalah US$82,5 juta lewat Portrait of Dr Gachet."
+  },
+  {
+   "konfigurasi": "beam 2 (bawaan)",
+   "jumlah_kata": 44,
+   "bigram_berulang": 0,
+   "detik": 1.08,
+   "ringkasan": "Rekor penjualan pelukis Belanda pada balai lelang adalah US$82,5 juta lewat Portrait of Dr Gachet. Lukisan tentang dokternya ini terjual pada tahun 1990. Pada pelelangan ini patung Alberto Giacometti dari tahun1951 terjual seharga lebih dari US$100 juta, di bawah rekor karya seniman Swiss itu"
+  },
+  {
+   "konfigurasi": "beam 4",
+   "jumlah_kata": 44,
+   "bigram_berulang": 0,
+   "detik": 1.28,
+   "ringkasan": "Rekor penjualan pelukis Belanda pada balai lelang adalah US$82,5 juta lewat Portrait of Dr Gachet. Lukisan tentang dokternya ini terjual pada tahun 1990. Pada pelelangan ini patung Alberto Giacometti dari tahun1951 terjual seharga lebih dari US$100 juta, di bawah rekor karya seniman Swiss itu"
+  },
+  {
+   "konfigurasi": "beam 4, length_pen 2.0",
+   "jumlah_kata": 44,
+   "bigram_berulang": 0,
+   "detik": 1.2,
+   "ringkasan": "Rekor penjualan pelukis Belanda pada balai lelang adalah US$82,5 juta lewat Portrait of Dr Gachet. Lukisan tentang dokternya ini terjual pada tahun 1990. Pada pelelangan ini patung Alberto Giacometti dari tahun1951 terjual seharga lebih dari US$100 juta, di bawah rekor karya seniman Swiss itu"
+  },
+  {
+   "konfigurasi": "sampling (top_p 0.9)",
+   "jumlah_kata": 45,
+   "bigram_berulang": 0,
+   "detik": 0.71,
+   "ringkasan": "Rekor penjualan pelukis Belanda pada balai lelang adalah US$82,5 juta lewat Portrait of Dr Gachet. Lukisan tentang dokternya terjual pada tahun 1990. Pada pelelangan ini patung Alberto Giacometti dari tahun 1951 terjual seharga lebih dari US$100 juta, di bawah rekor karya seniman Swiss itu senilai"
+  }
+ ],
+ "rasio_token_kata": 1.45,
+ "panjang_median": 472.0,
+ "persen_lebih_512": 0.45,
+ "d03_token": 18369,
+ "langkah4": [
+  {
+   "metode": "T5-small",
+   "rouge1": 0.204,
+   "rouge2": 0.046,
+   "rougeL": 0.147,
+   "novel_bigram": 0.052,
+   "jumlah_kata": 44.35,
+   "detik": 1.139
+  },
+  {
+   "metode": "TextRank (1 kalimat)",
+   "rouge1": 0.203,
+   "rouge2": 0.053,
+   "rougeL": 0.159,
+   "novel_bigram": 0.0,
+   "jumlah_kata": 20.7,
+   "detik": NaN
+  }
+ ],
+ "ref_novel": 0.7444802055538948,
+ "ref_kata": 21.15,
+ "n_kalah_rougeL": 11,
+ "ft": {
+  "sebelum": 0.14746983050355383,
+  "sesudah": 0.13954737307287116,
+  "kata_sebelum": 44.35,
+  "kata_sesudah": 16.65,
+  "loss_awal": 4.5192643165588375,
+  "loss_akhir": 4.352305364608765,
+  "lr3e3_rougeL": 0.14028230370023537,
+  "lr3e3_kata": 9.15,
+  "lr3e3_loss_akhir": 5.779451370239258
+ },
+ "halusinasi": {
+  "model": 0.0,
+  "referensi": 0.25
+ },
+ "tugas": [
+  {
+   "sistem": "TextRank (1 kalimat)",
+   "rouge1": 0.19668495539457362,
+   "rouge2": 0.05036554632915187,
+   "rougeL": 0.15009805209303836,
+   "novel_bigram": 0.0,
+   "jumlah_kata": 20.933333333333334,
+   "angka_tak_didukung": 0.0
+  },
+  {
+   "sistem": "T5-small sebelum FT",
+   "rouge1": 0.20921698314650217,
+   "rouge2": 0.05133110186811055,
+   "rougeL": 0.13175829694594537,
+   "novel_bigram": 0.05540699926088229,
+   "jumlah_kata": 46.36666666666667,
+   "angka_tak_didukung": 0.0
+  },
+  {
+   "sistem": "T5-small sesudah FT",
+   "rouge1": 0.20105374124649333,
+   "rouge2": 0.04644053461079076,
+   "rougeL": 0.1547800090650576,
+   "novel_bigram": 0.22061911860485786,
+   "jumlah_kata": 18.6,
+   "angka_tak_didukung": 0.03333333333333333
+  }
+ ],
+ "tugas_ref": {
+  "novel_bigram": 0.7521098396186648,
+  "jumlah_kata": 23.2,
+  "angka": 0.3
+ },
+ "tugas_manual": [
+  {
+   "sistem": "TextRank (1 kalimat)",
+   "kesetiaan": 5.0,
+   "kelancaran": 3.8,
+   "rata_manusia": 4.4,
+   "rougeL_5_artikel": 0.2530853485064012,
+   "rougeL_30_artikel": 0.15009805209303836,
+   "peringkat_rata_manusia": 1,
+   "peringkat_rougeL_5_artikel": 1,
+   "peringkat_rougeL_30_artikel": 2
+  },
+  {
+   "sistem": "T5-small sebelum FT",
+   "kesetiaan": 5.0,
+   "kelancaran": 2.6,
+   "rata_manusia": 3.8,
+   "rougeL_5_artikel": 0.12678339248399614,
+   "rougeL_30_artikel": 0.13175829694594537,
+   "peringkat_rata_manusia": 3,
+   "peringkat_rougeL_5_artikel": 3,
+   "peringkat_rougeL_30_artikel": 3
+  },
+  {
+   "sistem": "T5-small sesudah FT",
+   "kesetiaan": 3.2,
+   "kelancaran": 4.8,
+   "rata_manusia": 4.0,
+   "rougeL_5_artikel": 0.15100299010073445,
+   "rougeL_30_artikel": 0.1547800090650576,
+   "peringkat_rata_manusia": 2,
+   "peringkat_rougeL_5_artikel": 2,
+   "peringkat_rougeL_30_artikel": 1
+  }
+ ]
+}
